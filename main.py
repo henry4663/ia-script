@@ -5,7 +5,7 @@ import urllib.request
 
 from brain.prompts import SYSTEM_PROMPT
 from brain.knowledge import build_knowledge_context
-from brain.quick_answers import find_quick_answer
+from brain.neural_engine import ZXNeuralEngine
 
 OLLAMA_URL = os.getenv("GAMESEEK_OLLAMA_URL", "http://localhost:11434/api/chat")
 MODEL = os.getenv("GAMESEEK_MODEL", "qwen3.5:4b")
@@ -50,10 +50,12 @@ def ask_ollama(messages):
 
 
 def main():
-    print("\n=== ZX Code AI ===")
-    print("Assistente local para Roblox Luau, HTML, CSS e JavaScript.")
-    print(f"Modelo: {MODEL} | contexto: {NUM_CTX} | limite de saída: {NUM_PREDICT}")
-    print("15 respostas rápidas ativadas. Digite /sair para encerrar.\n")
+    neural = ZXNeuralEngine()
+    print("\n=== ZX Code AI | ZX Neural Engine ===")
+    print("Motor neural próprio para reconhecer dúvidas de programação.")
+    print(f"Modelo neural: {'carregado' if neural.model else 'não treinado'}")
+    print(f"Modelo auxiliar: Ollama / {MODEL}")
+    print("Digite /sair para encerrar.\n")
 
     messages = [{"role": "system", "content": SYSTEM_PROMPT}]
     while True:
@@ -69,16 +71,14 @@ def main():
         if not prompt:
             continue
 
-        quick_answer = find_quick_answer(prompt)
-        if quick_answer:
-            print("\nZX Code AI [resposta rápida] > " + quick_answer + "\n")
+        prediction = neural.predict(prompt)
+        if prediction:
+            print("\nZX Neural Engine > " + prediction["answer"])
+            print(f"[intenção: {prediction['intent']} | confiança: {prediction['confidence']:.0%}]\n")
             continue
 
-        context = build_knowledge_context(prompt, limit=3)
-        user_content = prompt
-        if context:
-            user_content += "\n\n" + context
-
+        context = build_knowledge_context(prompt, limit=2)
+        user_content = prompt + (("\n\n" + context) if context else "")
         messages.append({"role": "user", "content": user_content})
         try:
             answer = ask_ollama(messages)
