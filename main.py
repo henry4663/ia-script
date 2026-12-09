@@ -5,6 +5,7 @@ import urllib.request
 
 from brain.prompts import SYSTEM_PROMPT
 from brain.knowledge import build_knowledge_context
+from brain.quick_answers import find_quick_answer
 
 OLLAMA_URL = os.getenv("GAMESEEK_OLLAMA_URL", "http://localhost:11434/api/chat")
 MODEL = os.getenv("GAMESEEK_MODEL", "qwen3.5:4b")
@@ -27,7 +28,7 @@ def ask_ollama(messages):
     )
     try:
         with urllib.request.urlopen(request, timeout=300) as response:
-            print("\nGameSeek > ", end="", flush=True)
+            print("\nZX Code AI > ", end="", flush=True)
             answer_parts = []
             for line in response:
                 if not line.strip():
@@ -50,9 +51,9 @@ def ask_ollama(messages):
 
 def main():
     print("\n=== ZX Code AI ===")
-    print("Assistente local para Roblox Luau, HTML e CSS.")
+    print("Assistente local para Roblox Luau, HTML, CSS e JavaScript.")
     print(f"Modelo: {MODEL} | contexto: {NUM_CTX} | limite de saída: {NUM_PREDICT}")
-    print("Digite /sair para encerrar.\n")
+    print("15 respostas rápidas ativadas. Digite /sair para encerrar.\n")
 
     messages = [{"role": "system", "content": SYSTEM_PROMPT}]
     while True:
@@ -68,6 +69,11 @@ def main():
         if not prompt:
             continue
 
+        quick_answer = find_quick_answer(prompt)
+        if quick_answer:
+            print("\nZX Code AI [resposta rápida] > " + quick_answer + "\n")
+            continue
+
         context = build_knowledge_context(prompt, limit=3)
         user_content = prompt
         if context:
@@ -77,7 +83,6 @@ def main():
         try:
             answer = ask_ollama(messages)
             messages.append({"role": "assistant", "content": answer})
-            # Mantém o histórico curto para reduzir o tempo de processamento.
             if len(messages) > 9:
                 messages = [messages[0]] + messages[-8:]
         except (RuntimeError, KeyError, json.JSONDecodeError) as exc:
