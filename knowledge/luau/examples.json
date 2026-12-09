@@ -1,0 +1,902 @@
+[
+  {
+    "id": "LU-001",
+    "title": "leaderstats de moedas",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de leaderstats de moedas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-002",
+    "title": "sistema de dinheiro",
+    "category": "Dados",
+    "description": "Exemplo base de sistema de dinheiro. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-003",
+    "title": "salvar dados com DataStore",
+    "category": "Interface",
+    "description": "Exemplo base de salvar dados com datastore. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-004",
+    "title": "carregar dados do jogador",
+    "category": "Mundo",
+    "description": "Exemplo base de carregar dados do jogador. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-005",
+    "title": "botão de ganhar moedas",
+    "category": "NPC e interação",
+    "description": "Exemplo base de botão de ganhar moedas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-006",
+    "title": "parte que dá moedas",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de parte que dá moedas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-007",
+    "title": "loja de itens",
+    "category": "Dados",
+    "description": "Exemplo base de loja de itens. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-008",
+    "title": "comprar item com moedas",
+    "category": "Interface",
+    "description": "Exemplo base de comprar item com moedas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-009",
+    "title": "inventário simples",
+    "category": "Mundo",
+    "description": "Exemplo base de inventário simples. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-010",
+    "title": "equipar ferramenta",
+    "category": "NPC e interação",
+    "description": "Exemplo base de equipar ferramenta. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-011",
+    "title": "sistema de níveis",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de sistema de níveis. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-012",
+    "title": "barra de experiência",
+    "category": "Dados",
+    "description": "Exemplo base de barra de experiência. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-013",
+    "title": "ganhar XP",
+    "category": "Interface",
+    "description": "Exemplo base de ganhar xp. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-014",
+    "title": "missão diária",
+    "category": "Mundo",
+    "description": "Exemplo base de missão diária. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-015",
+    "title": "sistema de checkpoint",
+    "category": "NPC e interação",
+    "description": "Exemplo base de sistema de checkpoint. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-016",
+    "title": "respawn no checkpoint",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de respawn no checkpoint. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-017",
+    "title": "porta com ProximityPrompt",
+    "category": "Dados",
+    "description": "Exemplo base de porta com proximityprompt. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-018",
+    "title": "porta que abre com botão",
+    "category": "Interface",
+    "description": "Exemplo base de porta que abre com botão. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-019",
+    "title": "teleporte entre áreas",
+    "category": "Mundo",
+    "description": "Exemplo base de teleporte entre áreas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-020",
+    "title": "teleporte para lobby",
+    "category": "NPC e interação",
+    "description": "Exemplo base de teleporte para lobby. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-021",
+    "title": "cronômetro de rodada",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de cronômetro de rodada. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-022",
+    "title": "iniciar rodada",
+    "category": "Dados",
+    "description": "Exemplo base de iniciar rodada. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-023",
+    "title": "finalizar rodada",
+    "category": "Interface",
+    "description": "Exemplo base de finalizar rodada. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-024",
+    "title": "contador de jogadores",
+    "category": "Mundo",
+    "description": "Exemplo base de contador de jogadores. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-025",
+    "title": "sistema de equipes",
+    "category": "NPC e interação",
+    "description": "Exemplo base de sistema de equipes. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-026",
+    "title": "atribuir equipes",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de atribuir equipes. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-027",
+    "title": "placar de vitórias",
+    "category": "Dados",
+    "description": "Exemplo base de placar de vitórias. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-028",
+    "title": "contador de eliminações",
+    "category": "Interface",
+    "description": "Exemplo base de contador de eliminações. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-029",
+    "title": "zona segura",
+    "category": "Mundo",
+    "description": "Exemplo base de zona segura. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-030",
+    "title": "zona de dano",
+    "category": "NPC e interação",
+    "description": "Exemplo base de zona de dano. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-031",
+    "title": "cura ao tocar parte",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de cura ao tocar parte. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-032",
+    "title": "poção de velocidade",
+    "category": "Dados",
+    "description": "Exemplo base de poção de velocidade. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-033",
+    "title": "corrida com sprint",
+    "category": "Interface",
+    "description": "Exemplo base de corrida com sprint. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-034",
+    "title": "pulo duplo",
+    "category": "Mundo",
+    "description": "Exemplo base de pulo duplo. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-035",
+    "title": "dash com cooldown",
+    "category": "NPC e interação",
+    "description": "Exemplo base de dash com cooldown. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-036",
+    "title": "habilidade com cooldown",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de habilidade com cooldown. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-037",
+    "title": " botão de habilidade",
+    "category": "Dados",
+    "description": "Exemplo base de  botão de habilidade. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-038",
+    "title": "GUI de vida",
+    "category": "Interface",
+    "description": "Exemplo base de gui de vida. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-039",
+    "title": "GUI de moedas",
+    "category": "Mundo",
+    "description": "Exemplo base de gui de moedas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-040",
+    "title": "GUI de nível",
+    "category": "NPC e interação",
+    "description": "Exemplo base de gui de nível. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-041",
+    "title": "atualizar TextLabel",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de atualizar textlabel. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-042",
+    "title": "menu principal",
+    "category": "Dados",
+    "description": "Exemplo base de menu principal. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-043",
+    "title": "botão iniciar",
+    "category": "Interface",
+    "description": "Exemplo base de botão iniciar. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-044",
+    "title": "botão de configurações",
+    "category": "Mundo",
+    "description": "Exemplo base de botão de configurações. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-045",
+    "title": "abrir e fechar painel",
+    "category": "NPC e interação",
+    "description": "Exemplo base de abrir e fechar painel. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-046",
+    "title": "animação de GUI",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de animação de gui. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-047",
+    "title": "efeito de fade",
+    "category": "Dados",
+    "description": "Exemplo base de efeito de fade. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-048",
+    "title": "notificação na tela",
+    "category": "Interface",
+    "description": "Exemplo base de notificação na tela. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-049",
+    "title": "mensagem de boas-vindas",
+    "category": "Mundo",
+    "description": "Exemplo base de mensagem de boas-vindas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-050",
+    "title": "sistema de chat local",
+    "category": "NPC e interação",
+    "description": "Exemplo base de sistema de chat local. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-051",
+    "title": "detector de tecla",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de detector de tecla. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-052",
+    "title": "controle mobile",
+    "category": "Dados",
+    "description": "Exemplo base de controle mobile. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-053",
+    "title": "botão mobile",
+    "category": "Interface",
+    "description": "Exemplo base de botão mobile. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-054",
+    "title": "câmera em terceira pessoa",
+    "category": "Mundo",
+    "description": "Exemplo base de câmera em terceira pessoa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-055",
+    "title": "câmera de lobby",
+    "category": "NPC e interação",
+    "description": "Exemplo base de câmera de lobby. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-056",
+    "title": "lanterna simples",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de lanterna simples. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-057",
+    "title": "ciclo dia e noite",
+    "category": "Dados",
+    "description": "Exemplo base de ciclo dia e noite. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-058",
+    "title": "mudança de iluminação",
+    "category": "Interface",
+    "description": "Exemplo base de mudança de iluminação. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-059",
+    "title": "efeito de neblina",
+    "category": "Mundo",
+    "description": "Exemplo base de efeito de neblina. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-060",
+    "title": "som ao tocar parte",
+    "category": "NPC e interação",
+    "description": "Exemplo base de som ao tocar parte. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-061",
+    "title": "música por área",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de música por área. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-062",
+    "title": "partículas ao coletar",
+    "category": "Dados",
+    "description": "Exemplo base de partículas ao coletar. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-063",
+    "title": "efeito de coleta",
+    "category": "Interface",
+    "description": "Exemplo base de efeito de coleta. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-064",
+    "title": "moeda giratória",
+    "category": "Mundo",
+    "description": "Exemplo base de moeda giratória. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-065",
+    "title": "objeto que flutua",
+    "category": "NPC e interação",
+    "description": "Exemplo base de objeto que flutua. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-066",
+    "title": "plataforma móvel",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de plataforma móvel. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-067",
+    "title": "plataforma que cai",
+    "category": "Dados",
+    "description": "Exemplo base de plataforma que cai. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-068",
+    "title": "ponte que aparece",
+    "category": "Interface",
+    "description": "Exemplo base de ponte que aparece. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-069",
+    "title": "botão que ativa mecanismo",
+    "category": "Mundo",
+    "description": "Exemplo base de botão que ativa mecanismo. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-070",
+    "title": "alavanca interativa",
+    "category": "NPC e interação",
+    "description": "Exemplo base de alavanca interativa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-071",
+    "title": "NPC que conversa",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de npc que conversa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-072",
+    "title": "NPC que segue ponto",
+    "category": "Dados",
+    "description": "Exemplo base de npc que segue ponto. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-073",
+    "title": "NPC patrulha simples",
+    "category": "Interface",
+    "description": "Exemplo base de npc patrulha simples. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-074",
+    "title": "NPC que olha jogador",
+    "category": "Mundo",
+    "description": "Exemplo base de npc que olha jogador. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-075",
+    "title": "detectar jogador próximo",
+    "category": "NPC e interação",
+    "description": "Exemplo base de detectar jogador próximo. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-076",
+    "title": "sistema de interação",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de sistema de interação. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-077",
+    "title": "sistema de portas por chave",
+    "category": "Dados",
+    "description": "Exemplo base de sistema de portas por chave. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-078",
+    "title": "chave que abre porta",
+    "category": "Interface",
+    "description": "Exemplo base de chave que abre porta. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-079",
+    "title": "coletável que reaparece",
+    "category": "Mundo",
+    "description": "Exemplo base de coletável que reaparece. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-080",
+    "title": "item que desaparece ao pegar",
+    "category": "NPC e interação",
+    "description": "Exemplo base de item que desaparece ao pegar. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-081",
+    "title": "sistema de raridade",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de sistema de raridade. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-082",
+    "title": "drop de recompensa",
+    "category": "Dados",
+    "description": "Exemplo base de drop de recompensa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-083",
+    "title": "baú de recompensa",
+    "category": "Interface",
+    "description": "Exemplo base de baú de recompensa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-084",
+    "title": "roleta cosmética sem apostas",
+    "category": "Mundo",
+    "description": "Exemplo base de roleta cosmética sem apostas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-085",
+    "title": "sistema de códigos promocionais",
+    "category": "NPC e interação",
+    "description": "Exemplo base de sistema de códigos promocionais. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-086",
+    "title": "configuração de volume",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de configuração de volume. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-087",
+    "title": "salvar preferência",
+    "category": "Dados",
+    "description": "Exemplo base de salvar preferência. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-088",
+    "title": "bloquear reset acidental",
+    "category": "Interface",
+    "description": "Exemplo base de bloquear reset acidental. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-089",
+    "title": "detectar entrada na área",
+    "category": "Mundo",
+    "description": "Exemplo base de detectar entrada na área. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-090",
+    "title": "detectar saída da área",
+    "category": "NPC e interação",
+    "description": "Exemplo base de detectar saída da área. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-091",
+    "title": "contagem regressiva",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de contagem regressiva. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local stats = Instance.new(\"Folder\")\n    stats.Name = \"leaderstats\"\n    stats.Parent = player\n    local value = Instance.new(\"IntValue\")\n    value.Name = \"Moedas\"\n    value.Value = 0\n    value.Parent = stats\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-092",
+    "title": "votação de mapa",
+    "category": "Dados",
+    "description": "Exemplo base de votação de mapa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nPlayers.PlayerAdded:Connect(function(player)\n    local coins = Instance.new(\"IntValue\")\n    coins.Name = \"Moedas\"\n    coins.Value = 0\n    coins.Parent = player\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-093",
+    "title": "seleção de mapa",
+    "category": "Interface",
+    "description": "Exemplo base de seleção de mapa. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local DataStoreService = game:GetService(\"DataStoreService\")\nlocal store = DataStoreService:GetDataStore(\"Dados_v1\")\ngame.Players.PlayerAdded:Connect(function(player)\n    local ok, data = pcall(function() return store:GetAsync(\"p_\" .. player.UserId) end)\n    if ok and type(data) == \"number\" then player:SetAttribute(\"Moedas\", data) end\nend)\ngame.Players.PlayerRemoving:Connect(function(player)\n    local value = player:GetAttribute(\"Moedas\") or 0\n    pcall(function() store:SetAsync(\"p_\" .. player.UserId, value) end)\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-094",
+    "title": "sistema de rounds",
+    "category": "Mundo",
+    "description": "Exemplo base de sistema de rounds. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal prompt = part:FindFirstChildOfClass(\"ProximityPrompt\")\nif prompt then\n    prompt.Triggered:Connect(function(player)\n        print(player.Name .. \" interagiu\")\n    end)\nend",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-095",
+    "title": "equipe vencedora",
+    "category": "NPC e interação",
+    "description": "Exemplo base de equipe vencedora. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local part = script.Parent\nlocal debounce = {}\npart.Touched:Connect(function(hit)\n    local character = hit.Parent\n    local player = game.Players:GetPlayerFromCharacter(character)\n    if not player or debounce[player] then return end\n    debounce[player] = true\n    print(\"Coletado por \" .. player.Name)\n    task.wait(1)\n    debounce[player] = nil\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-096",
+    "title": "sistema de títulos",
+    "category": "Jogabilidade",
+    "description": "Exemplo base de sistema de títulos. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local TweenService = game:GetService(\"TweenService\")\nlocal part = script.Parent\nlocal goal = {Position = part.Position + Vector3.new(0, 8, 0)}\nlocal tween = TweenService:Create(part, TweenInfo.new(1), goal)\ntween:Play()",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-097",
+    "title": "badge por conquista",
+    "category": "Dados",
+    "description": "Exemplo base de badge por conquista. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal function setup(player)\n    player.CharacterAdded:Connect(function(character)\n        local humanoid = character:WaitForChild(\"Humanoid\")\n        humanoid.WalkSpeed = 16\n        humanoid.JumpPower = 50\n    end)\nend\nPlayers.PlayerAdded:Connect(setup)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-098",
+    "title": "tutorial inicial",
+    "category": "Interface",
+    "description": "Exemplo base de tutorial inicial. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local button = script.Parent\nbutton.Activated:Connect(function()\n    print(\"Botão ativado\")\nend)",
+    "placement": "LocalScript na GUI",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-099",
+    "title": "tutorial por etapas",
+    "category": "Mundo",
+    "description": "Exemplo base de tutorial por etapas. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local RunService = game:GetService(\"RunService\")\nlocal part = script.Parent\nlocal start = part.Position\nlocal t = 0\nRunService.Heartbeat:Connect(function(dt)\n    t += dt\n    part.Position = start + Vector3.new(0, math.sin(t * 2), 0)\nend)",
+    "placement": "Script dentro da peça/modelo",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  },
+  {
+    "id": "LU-100",
+    "title": "painel de administrador privado",
+    "category": "NPC e interação",
+    "description": "Exemplo base de painel de administrador privado. Ajuste nomes, valores e referências ao seu projeto.",
+    "code": "local Players = game:GetService(\"Players\")\nlocal part = script.Parent\npart.Touched:Connect(function(hit)\n    local player = Players:GetPlayerFromCharacter(hit.Parent)\n    if player then player:SetAttribute(\"Checkpoint\", part.Position) end\nend)",
+    "placement": "Script em ServerScriptService ou no objeto indicado",
+    "notes": "Teste no Roblox Studio usando Play. Para sistemas de servidor, valide os dados recebidos e mantenha decisões importantes no servidor."
+  }
+]
