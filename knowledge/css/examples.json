@@ -1,0 +1,402 @@
+[
+  {
+    "id": "CS-001",
+    "title": "reset básico",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para reset básico.",
+    "code": "/* reset básico */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-002",
+    "title": "centralizar conteúdo",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para centralizar conteúdo.",
+    "code": "/* centralizar conteúdo */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-003",
+    "title": "cartão moderno",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para cartão moderno.",
+    "code": "/* cartão moderno */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-004",
+    "title": "botão com hover",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para botão com hover.",
+    "code": "/* botão com hover */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-005",
+    "title": "botão com foco acessível",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para botão com foco acessível.",
+    "code": "/* botão com foco acessível */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-006",
+    "title": "menu horizontal",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para menu horizontal.",
+    "code": "/* menu horizontal */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-007",
+    "title": "menu mobile flexível",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para menu mobile flexível.",
+    "code": "/* menu mobile flexível */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-008",
+    "title": "grade responsiva",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para grade responsiva.",
+    "code": "/* grade responsiva */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-009",
+    "title": "layout em duas colunas",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para layout em duas colunas.",
+    "code": "/* layout em duas colunas */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-010",
+    "title": "layout de dashboard",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para layout de dashboard.",
+    "code": "/* layout de dashboard */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-011",
+    "title": "barra lateral",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para barra lateral.",
+    "code": "/* barra lateral */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-012",
+    "title": "cabeçalho fixo",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para cabeçalho fixo.",
+    "code": "/* cabeçalho fixo */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-013",
+    "title": "rodapé simples",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para rodapé simples.",
+    "code": "/* rodapé simples */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-014",
+    "title": "fundo em gradiente",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para fundo em gradiente.",
+    "code": "/* fundo em gradiente */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-015",
+    "title": "texto com gradiente",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para texto com gradiente.",
+    "code": "/* texto com gradiente */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-016",
+    "title": "borda animada",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para borda animada.",
+    "code": "/* borda animada */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-017",
+    "title": "sombra suave",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para sombra suave.",
+    "code": "/* sombra suave */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-018",
+    "title": "imagem com proporção",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para imagem com proporção.",
+    "code": "/* imagem com proporção */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-019",
+    "title": "avatar circular",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para avatar circular.",
+    "code": "/* avatar circular */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-020",
+    "title": "badge de status",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para badge de status.",
+    "code": "/* badge de status */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-021",
+    "title": "campo de formulário",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para campo de formulário.",
+    "code": "/* campo de formulário */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-022",
+    "title": "formulário em coluna",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para formulário em coluna.",
+    "code": "/* formulário em coluna */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-023",
+    "title": "mensagem de alerta",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para mensagem de alerta.",
+    "code": "/* mensagem de alerta */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-024",
+    "title": "tooltip com CSS",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para tooltip com css.",
+    "code": "/* tooltip com CSS */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-025",
+    "title": "modal visual",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para modal visual.",
+    "code": "/* modal visual */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-026",
+    "title": "abas visuais",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para abas visuais.",
+    "code": "/* abas visuais */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-027",
+    "title": "acordeão visual",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para acordeão visual.",
+    "code": "/* acordeão visual */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-028",
+    "title": "barra de progresso",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para barra de progresso.",
+    "code": "/* barra de progresso */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-029",
+    "title": "spinner de carregamento",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para spinner de carregamento.",
+    "code": "/* spinner de carregamento */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-030",
+    "title": "skeleton loading",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para skeleton loading.",
+    "code": "/* skeleton loading */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-031",
+    "title": "animação de entrada",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para animação de entrada.",
+    "code": "/* animação de entrada */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-032",
+    "title": "animação de flutuação",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para animação de flutuação.",
+    "code": "/* animação de flutuação */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-033",
+    "title": "transição suave",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para transição suave.",
+    "code": "/* transição suave */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-034",
+    "title": "tema escuro",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para tema escuro.",
+    "code": "/* tema escuro */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-035",
+    "title": "tema claro",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para tema claro.",
+    "code": "/* tema claro */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-036",
+    "title": "variáveis de tema",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para variáveis de tema.",
+    "code": "/* variáveis de tema */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-037",
+    "title": "tipografia fluida",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para tipografia fluida.",
+    "code": "/* tipografia fluida */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-038",
+    "title": "container responsivo",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para container responsivo.",
+    "code": "/* container responsivo */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-039",
+    "title": "tabela responsiva",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para tabela responsiva.",
+    "code": "/* tabela responsiva */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-040",
+    "title": "lista estilizada",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para lista estilizada.",
+    "code": "/* lista estilizada */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-041",
+    "title": "cartão de perfil",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para cartão de perfil.",
+    "code": "/* cartão de perfil */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-042",
+    "title": "cartão de preço",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para cartão de preço.",
+    "code": "/* cartão de preço */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-043",
+    "title": "galeria responsiva",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para galeria responsiva.",
+    "code": "/* galeria responsiva */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-044",
+    "title": "efeito de imagem hover",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para efeito de imagem hover.",
+    "code": "/* efeito de imagem hover */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-045",
+    "title": "overlay em imagem",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para overlay em imagem.",
+    "code": "/* overlay em imagem */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-046",
+    "title": "separador decorativo",
+    "category": "Layout",
+    "description": "Estilo CSS reutilizável para separador decorativo.",
+    "code": "/* separador decorativo */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-047",
+    "title": "scroll suave",
+    "category": "Componentes",
+    "description": "Estilo CSS reutilizável para scroll suave.",
+    "code": "/* scroll suave */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-048",
+    "title": "foco de teclado",
+    "category": "Animações",
+    "description": "Estilo CSS reutilizável para foco de teclado.",
+    "code": "/* foco de teclado */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-049",
+    "title": "estado desabilitado",
+    "category": "Acessibilidade",
+    "description": "Estilo CSS reutilizável para estado desabilitado.",
+    "code": "/* estado desabilitado */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  },
+  {
+    "id": "CS-050",
+    "title": "layout para celular",
+    "category": "Responsivo",
+    "description": "Estilo CSS reutilizável para layout para celular.",
+    "code": "/* layout para celular */\n:root {\n  --cor-fundo: #f4f4f5;\n  --cor-texto: #18181b;\n  --cor-destaque: #6d5dfc;\n  --espaco: 1rem;\n}\n.componente {\n  box-sizing: border-box;\n  color: var(--cor-texto);\n  background: var(--cor-fundo);\n  padding: var(--espaco);\n  border-radius: 12px;\n  transition: transform .2s ease, box-shadow .2s ease;\n}\n.componente:hover { transform: translateY(-2px); }\n.componente:focus-visible { outline: 3px solid var(--cor-destaque); outline-offset: 3px; }\n@media (max-width: 600px) {\n  .componente { padding: .75rem; }\n}",
+    "notes": "Copie para styles.css e aplique a classe .componente ao elemento desejado."
+  }
+]
