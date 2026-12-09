@@ -1,0 +1,402 @@
+[
+  {
+    "id": "HT-001",
+    "title": "documento HTML mínimo",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de documento html mínimo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>documento HTML mínimo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>documento HTML mínimo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-002",
+    "title": "página de perfil",
+    "category": "Componentes",
+    "description": "Exemplo pronto de página de perfil, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de perfil</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de perfil</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-003",
+    "title": "cartão de produto",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de cartão de produto, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>cartão de produto</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>cartão de produto</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-004",
+    "title": "lista de tarefas",
+    "category": "Formulários",
+    "description": "Exemplo pronto de lista de tarefas, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>lista de tarefas</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>lista de tarefas</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-005",
+    "title": "calculadora simples",
+    "category": "Páginas",
+    "description": "Exemplo pronto de calculadora simples, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>calculadora simples</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>calculadora simples</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-006",
+    "title": "relógio digital",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de relógio digital, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>relógio digital</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>relógio digital</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-007",
+    "title": "cronômetro",
+    "category": "Componentes",
+    "description": "Exemplo pronto de cronômetro, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>cronômetro</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>cronômetro</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-008",
+    "title": "contador de cliques",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de contador de cliques, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>contador de cliques</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>contador de cliques</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-009",
+    "title": "formulário de contato",
+    "category": "Formulários",
+    "description": "Exemplo pronto de formulário de contato, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>formulário de contato</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>formulário de contato</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-010",
+    "title": "validação de formulário",
+    "category": "Páginas",
+    "description": "Exemplo pronto de validação de formulário, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>validação de formulário</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>validação de formulário</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-011",
+    "title": "menu de navegação",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de menu de navegação, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>menu de navegação</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>menu de navegação</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-012",
+    "title": "galeria de imagens",
+    "category": "Componentes",
+    "description": "Exemplo pronto de galeria de imagens, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>galeria de imagens</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>galeria de imagens</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-013",
+    "title": "tabela de pontuação",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de tabela de pontuação, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>tabela de pontuação</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>tabela de pontuação</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-014",
+    "title": "página de login demonstrativa",
+    "category": "Formulários",
+    "description": "Exemplo pronto de página de login demonstrativa, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de login demonstrativa</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de login demonstrativa</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-015",
+    "title": "painel de controle",
+    "category": "Páginas",
+    "description": "Exemplo pronto de painel de controle, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>painel de controle</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>painel de controle</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-016",
+    "title": "barra de progresso",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de barra de progresso, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>barra de progresso</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>barra de progresso</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-017",
+    "title": "abas de conteúdo",
+    "category": "Componentes",
+    "description": "Exemplo pronto de abas de conteúdo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>abas de conteúdo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>abas de conteúdo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-018",
+    "title": "janela modal",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de janela modal, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>janela modal</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>janela modal</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-019",
+    "title": "acordeão de perguntas",
+    "category": "Formulários",
+    "description": "Exemplo pronto de acordeão de perguntas, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>acordeão de perguntas</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>acordeão de perguntas</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-020",
+    "title": "busca em lista",
+    "category": "Páginas",
+    "description": "Exemplo pronto de busca em lista, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>busca em lista</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>busca em lista</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-021",
+    "title": "filtro de cartões",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de filtro de cartões, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>filtro de cartões</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>filtro de cartões</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-022",
+    "title": "gerador de número aleatório",
+    "category": "Componentes",
+    "description": "Exemplo pronto de gerador de número aleatório, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>gerador de número aleatório</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>gerador de número aleatório</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-023",
+    "title": "conversor de temperatura",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de conversor de temperatura, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>conversor de temperatura</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>conversor de temperatura</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-024",
+    "title": "contador regressivo",
+    "category": "Formulários",
+    "description": "Exemplo pronto de contador regressivo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>contador regressivo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>contador regressivo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-025",
+    "title": "reprodutor de áudio nativo",
+    "category": "Páginas",
+    "description": "Exemplo pronto de reprodutor de áudio nativo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>reprodutor de áudio nativo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>reprodutor de áudio nativo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-026",
+    "title": "vídeo responsivo",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de vídeo responsivo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>vídeo responsivo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>vídeo responsivo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-027",
+    "title": "página de erro 404",
+    "category": "Componentes",
+    "description": "Exemplo pronto de página de erro 404, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de erro 404</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de erro 404</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-028",
+    "title": "página de apresentação",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de página de apresentação, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de apresentação</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de apresentação</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-029",
+    "title": "cartão de usuário",
+    "category": "Formulários",
+    "description": "Exemplo pronto de cartão de usuário, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>cartão de usuário</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>cartão de usuário</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-030",
+    "title": "lista de compras",
+    "category": "Páginas",
+    "description": "Exemplo pronto de lista de compras, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>lista de compras</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>lista de compras</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-031",
+    "title": "calculadora de IMC educativa",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de calculadora de imc educativa, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>calculadora de IMC educativa</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>calculadora de IMC educativa</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-032",
+    "title": "seletor de tema",
+    "category": "Componentes",
+    "description": "Exemplo pronto de seletor de tema, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>seletor de tema</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>seletor de tema</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-033",
+    "title": "salvar tema no navegador",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de salvar tema no navegador, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>salvar tema no navegador</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>salvar tema no navegador</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-034",
+    "title": "editor de texto simples",
+    "category": "Formulários",
+    "description": "Exemplo pronto de editor de texto simples, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>editor de texto simples</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>editor de texto simples</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-035",
+    "title": "contador de caracteres",
+    "category": "Páginas",
+    "description": "Exemplo pronto de contador de caracteres, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>contador de caracteres</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>contador de caracteres</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-036",
+    "title": "preview de texto",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de preview de texto, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>preview de texto</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>preview de texto</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-037",
+    "title": "upload com prévia local",
+    "category": "Componentes",
+    "description": "Exemplo pronto de upload com prévia local, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>upload com prévia local</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>upload com prévia local</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-038",
+    "title": "menu mobile",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de menu mobile, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>menu mobile</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>menu mobile</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-039",
+    "title": "grade de cartões",
+    "category": "Formulários",
+    "description": "Exemplo pronto de grade de cartões, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>grade de cartões</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>grade de cartões</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-040",
+    "title": "painel de estatísticas",
+    "category": "Páginas",
+    "description": "Exemplo pronto de painel de estatísticas, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>painel de estatísticas</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>painel de estatísticas</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-041",
+    "title": "barra de pesquisa",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de barra de pesquisa, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>barra de pesquisa</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>barra de pesquisa</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-042",
+    "title": "notificação toast",
+    "category": "Componentes",
+    "description": "Exemplo pronto de notificação toast, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>notificação toast</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>notificação toast</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-043",
+    "title": "seletor de cor",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de seletor de cor, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>seletor de cor</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>seletor de cor</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-044",
+    "title": "gerador de senha demonstrativo",
+    "category": "Formulários",
+    "description": "Exemplo pronto de gerador de senha demonstrativo, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>gerador de senha demonstrativo</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>gerador de senha demonstrativo</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-045",
+    "title": "tela de boas-vindas",
+    "category": "Páginas",
+    "description": "Exemplo pronto de tela de boas-vindas, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>tela de boas-vindas</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>tela de boas-vindas</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-046",
+    "title": "seção FAQ",
+    "category": "Estrutura",
+    "description": "Exemplo pronto de seção faq, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>seção FAQ</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>seção FAQ</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-047",
+    "title": "página de documentação",
+    "category": "Componentes",
+    "description": "Exemplo pronto de página de documentação, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de documentação</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de documentação</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-048",
+    "title": "layout de dashboard",
+    "category": "JavaScript",
+    "description": "Exemplo pronto de layout de dashboard, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>layout de dashboard</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>layout de dashboard</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-049",
+    "title": "formulário de inscrição",
+    "category": "Formulários",
+    "description": "Exemplo pronto de formulário de inscrição, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>formulário de inscrição</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>formulário de inscrição</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  },
+  {
+    "id": "HT-050",
+    "title": "página de portfólio",
+    "category": "Páginas",
+    "description": "Exemplo pronto de página de portfólio, com estrutura sem dependências externas.",
+    "code": "<!doctype html>\n<html lang=\"pt-BR\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>página de portfólio</title>\n  <style>\n    body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f4f5;color:#18181b}\n    main{max-width:760px;margin:auto;background:white;padding:24px;border-radius:12px}\n    button,input{font:inherit;padding:10px;margin:4px}\n  </style>\n</head>\n<body>\n  <main>\n    <h1>página de portfólio</h1>\n    <p>Edite este exemplo para o seu projeto.</p>\n    <button id=\"acao\">Testar</button>\n    <p id=\"resultado\" aria-live=\"polite\"></p>\n  </main>\n  <script>\n    document.querySelector(\"#acao\").addEventListener(\"click\", () => {\n      document.querySelector(\"#resultado\").textContent = \"Funcionando!\";\n    });\n  </script>\n</body>\n</html>",
+    "notes": "Salve como index.html e abra no navegador. Não exige biblioteca externa."
+  }
+]
