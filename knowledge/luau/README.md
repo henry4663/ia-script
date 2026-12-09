@@ -1,0 +1,1 @@
+# Conhecimento Luau\n\nEsta pasta guardará referências sobre Luau e Roblox Studio: tipos de script, serviços, eventos, Instances, física, interfaces e padrões de projeto.\n
